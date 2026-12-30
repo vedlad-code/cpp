@@ -12,7 +12,7 @@ int main() {
         cin >> vec[i];
     }
     int majorityElement = 0;
-    int frequency = 1;
+    int frequency = 0;
 
     for (int i = 0; i < size; i++) {
         if (frequency == 0) {
